@@ -1,16 +1,9 @@
-2 days of Python Engineering Practice
+# Python DSA Practice
 
-Daily Python programming practice and projects.
+Daily Python DSA problem-solving practice.
 
- Topics
-- Python fundamentals
-- Functions and loops
-- Lists, tuples, sets and dictionaries
-- Problem solving
-
- Projects
-- Calculator
-- Number Guessing Game
-
- Goal
-Build strong Python programming skills for backend development and AI engineering.
+## Problems
+- Two Sum
+- Contains Duplicate
+- Valid Anagram
+- Best Time to Buy and Sell Stock
